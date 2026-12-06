@@ -45,3 +45,21 @@ I used the **Provision on demand** feature to force each change through immediat
 - Why UPN suffixes matter when an on-prem domain isn't routable.
 - How to scope a sync to specific OUs so only intended objects reach the cloud.
 - How to verify joiner, mover, and leaver changes end to end, and how to troubleshoot agent setup issues.
+
+## Screenshots
+
+**Provisioning agent active in the Entra admin center**
+
+![Provisioning agent showing active status](agent-active.png)
+
+**Lab users synced into Entra ID**
+
+![Synced users listed in Entra ID](entra-users-synced.png)
+
+**Test 1 (Leaver): Ian Park disabled in Active Directory shows Disabled in Entra**
+
+![Ian Park showing Disabled in Entra](test1-disabled-user.png)
+
+**Provision on demand: successful run**
+
+![Provision on demand results](provision-on-demand.png)
