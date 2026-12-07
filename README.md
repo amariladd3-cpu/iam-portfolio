@@ -12,8 +12,8 @@ Hands-on identity and access management (IAM) projects built in a home lab, docu
 | 1 | [Hybrid identity: on-prem Active Directory synced to Microsoft Entra ID](01-hybrid-identity/) | Complete |
 | 2 | [Joiner / mover / leaver automation with PowerShell](02-ad-automation/) | Complete |
 | 3 | [IAM access request ticketing in Jira Service Management](03-ticketing/) | Complete |
-| 4 | Role-based access control (RBAC) and separation of duties | Planned |
-| 5 | Access review / recertification | Planned |
+| 4 | [Role-based access control (RBAC) and separation of duties](04-rbac/) | Complete |
+| 5 | [Access review / recertification](05-access-review/) | Complete |
 | 6 | SSO, MFA, and Conditional Access | Planned |
 | 7 | Privileged access management | Planned |
 | 8 | Application access: app registrations, enterprise apps, and consent | Planned |
