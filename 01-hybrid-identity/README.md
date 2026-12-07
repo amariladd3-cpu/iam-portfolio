@@ -63,3 +63,7 @@ I used the **Provision on demand** feature to force each change through immediat
 **Provision on demand: successful run**
 
 ![Provision on demand results](provision-on-demand.png)
+
+## Business Impact
+
+Syncing on-premises Active Directory to Microsoft Entra ID means one set of accounts controls access to both on-premises and cloud resources. When someone leaves or changes roles, the change in Active Directory carries to the cloud, which reduces the risk of former employees keeping access.
