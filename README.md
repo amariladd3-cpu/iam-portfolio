@@ -14,7 +14,7 @@ Hands-on identity and access management (IAM) projects built in a home lab, docu
 | 3 | [IAM access request ticketing in Jira Service Management](03-ticketing/) | Complete |
 | 4 | [Role-based access control (RBAC) and separation of duties](04-rbac/) | Complete |
 | 5 | [Access review / recertification](05-access-review/) | Complete |
-| 6 | SSO, MFA, and Conditional Access | Planned |
+| 6 | [SSO, MFA, and Conditional Access](06-sso-mfa/) | Complete |
 | 7 | Privileged access management | Planned |
 | 8 | Application access: app registrations, enterprise apps, and consent | Planned |
 
