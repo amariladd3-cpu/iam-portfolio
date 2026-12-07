@@ -15,7 +15,7 @@ Hands-on identity and access management (IAM) projects built in a home lab, docu
 | 4 | [Role-based access control (RBAC) and separation of duties](04-rbac/) | Complete |
 | 5 | [Access review / recertification](05-access-review/) | Complete |
 | 6 | [SSO, MFA, and Conditional Access](06-sso-mfa/) | Complete |
-| 7 | Privileged access management | Planned |
+| 7 | [Privileged access management](07-privileged-access/) | Complete |
 | 8 | Application access: app registrations, enterprise apps, and consent | Planned |
 
 ## Skills Demonstrated
